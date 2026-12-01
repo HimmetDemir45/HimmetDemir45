@@ -1,12 +1,31 @@
-# 💫 About Me:
-🚀 Hi there, I'm Himmet!<br>I'm a sophomore Software Engineering Student at Karadeniz Technical University. I am passionate about Artificial Intelligence and Data Science, currently building a solid foundation in Machine Learning.<br><br>🔭 I’m currently working on: A secret project 🤫.<br><br>🌱 I’m currently learning: Machine Learning algorithms and Deep Learning concepts.<br><br>👯 I’m looking to collaborate on: Open Source projects related to AI and Automation.<br><br>⚡ Fun fact: When I'm not coding, I love doing sports 🏋️ and playing video games 🎮.<br><br>🛠️ Languages and Tools<br>Languages: Python, Java<br><br>AI & Data Science: TensorFlow, Scikit-learn, Pandas, NumPy, Matplotlib, OpenCV<br><br>Web & Database: Flask, MySQL<br><br>Tools: Git<br><br>
+## Hi, I'm Himmet 👋
 
+Software Engineering student at **Karadeniz Technical University** (3rd year).
+I'm focused on machine learning and computer vision, and I build full-stack web apps along the way.
 
-# 💻 Tech Stack:
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=plastic&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=plastic&logo=python&logoColor=ffdd54) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=plastic&logo=flask&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=plastic&logo=mysql&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=plastic&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=plastic&logo=numpy&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=plastic&logo=Matplotlib&logoColor=black) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=plastic&logo=Keras&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=plastic&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=plastic&logo=scikit-learn&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=plastic&logo=TensorFlow&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=plastic&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=plastic&logo=github&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=HimmetDemir45&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=HimmetDemir45&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=HimmetDemir45&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-himmetdemir-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/himmetdemir/)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+### Featured projects
+
+| Project | What it is | Stack |
+|---|---|---|
+| [**OkulKalkan**](https://github.com/HimmetDemir45/hsd_bir_sifir) | School safety early-warning system (team hackathon project): detects weapons, fights, falls and screams from camera and microphone feeds and alerts staff on a live dashboard | YOLO11, OpenCV, scikit-learn, FastAPI |
+| [**Akademik 2.0**](https://github.com/HimmetDemir45/student-course-selection-and-academic-management-program) | University course registration system with advisor approval, attendance, grades and weekly schedules | Django 5, MySQL, Docker, GitHub Actions |
+| [**Secure Messaging**](https://github.com/HimmetDemir45/criptology) | Client-server chat that encrypts text and files with AES-128 implemented from scratch (tested against FIPS-197 vectors). Team project, in progress: RSA / DH / ECC / Kyber key exchange comparison | Python, sockets |
+| [**LLM Council**](https://github.com/HimmetDemir45/llm-council-master) | Built on karpathy/llm-council: several LLMs answer, anonymously rank each other, and a chairman model writes the final answer. My version mixes local (Ollama) and free cloud models | FastAPI, React, Ollama |
+| [**Smart Library**](https://github.com/HimmetDemir45/SmartLibrarySystem) | Library management app with loans, fines, an admin dashboard and an AI assistant | Flask, MySQL, Ollama |
+| [**Fashion-MNIST**](https://github.com/HimmetDemir45/fashion-mnist) | Fixing the shirt vs. t-shirt confusion of a CNN with class weighting and augmentation | TensorFlow |
+
+### Tech
+
+**Languages**
+
+![](https://skillicons.dev/icons?i=py,java,c,js,bash)
+
+**ML / CV**
+
+![](https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv)
+
+**Web & tools**
+
+![](https://skillicons.dev/icons?i=django,flask,fastapi,react,mysql,docker,githubactions,git,linux)
