@@ -3,6 +3,8 @@
 Software Engineering student at **Karadeniz Technical University** (3rd year).
 I'm focused on machine learning and computer vision, and I build full-stack web apps along the way.
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-himmetdemir-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/himmetdemir/)
+
 ### Featured projects
 
 | Project | What it is | Stack |
